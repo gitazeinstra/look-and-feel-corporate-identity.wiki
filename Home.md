@@ -6,5 +6,5 @@
 [🧪 Testen](https://github.com/gitazeinstra/look-and-feel-corporate-identity/wiki/%F0%9F%A7%AA-Testen)\
 
 **Link naar de website**\
-[🔗gitazeinstra.github.io/the-client-website/](https://gitazeinstra.github.io/the-client-website/)
+[🔗gitazeinstra.github.io/look-and-feel-corporate-identity/](https://gitazeinstra.github.io/look-and-feel-corporate-identity/)
 
