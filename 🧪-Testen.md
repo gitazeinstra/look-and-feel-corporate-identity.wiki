@@ -9,3 +9,7 @@ Het lukte niet om te testen met de filter aan, maar het contrast van de Color Co
 ![image](https://github.com/gitazeinstra/look-and-feel-corporate-identity/assets/40466580/1d1f4dac-9c9a-41ac-a8ce-aae8b9ebcc2e)
 
 Wanneer de website klaar is wil ik een volledige test uitvoeren. 
+
+# Responsive
+
+De website is alleen nog responsive voor desktop m.u.v. de navbar. Maar die heeft ook nog betere styling nodig voor mobile versie. 
